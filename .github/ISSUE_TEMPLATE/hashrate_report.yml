@@ -36,11 +36,23 @@ body:
     attributes:
       label: Settings
       options:
-        - Tuned (power, core, memory set by me)
-        - No tuning (stock clocks, power limit only)
-        - --oc auto
+        - --oc-profile balanced
+        - --oc-profile eco
+        - --oc-profile power
+        - stock (no tuning, or power limit only)
+        - Manual flags (power, clocks, V/F curve, voltage)
     validations:
       required: true
+  - type: dropdown
+    id: tier
+    attributes:
+      label: OC tier (--oc-tier or :tier suffix)
+      description: When using an --oc-profile level.
+      options:
+        - normal (default)
+        - safe
+        - pro
+        - N/A (stock or manual)
   - type: input
     id: hashrate
     attributes:
@@ -59,8 +71,8 @@ body:
   - type: input
     id: clocks
     attributes:
-      label: Power limit, core offset, locked core, memory clock
-      placeholder: "--pl 200 --core-offset 400 --lock-core 2730 --lock-mem 810"
+      label: OC options (profile/tier or manual flags)
+      placeholder: "--oc-profile balanced --oc-tier normal  OR  --pl 200 --vf-points 20-78:+325 --lock-core 2730 --lock-mem 405"
   - type: dropdown
     id: platform
     attributes:
