@@ -11,5 +11,6 @@ Frontier hashrate · API · Rent profile · 1&nbsp;% devfee</p>
   <a href="https://katzeminer.com"><b>katzeminer.com</b></a> ·
   <a href="https://discord.gg/jQCkXNqNUA"><b>Discord</b></a> ·
   <a href="https://t.me/katzeminer_chat"><b>Telegram</b></a> ·
-  <a href="https://github.com/katzeminer/katzeminer/issues"><b>Issues</b></a>
+  <a href="https://github.com/katzeminer/katzeminer/issues"><b>Issues</b></a> ·
+  <a href="mailto:miner@katze.team"><b>miner@katze.team</b></a>
 </p>
